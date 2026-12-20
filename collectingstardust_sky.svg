@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#fff4c9" stop-opacity=".75"/>
+      <stop offset=".24" stop-color="#ffdc9d" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#ffd39c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="trail">
+      <stop stop-color="#fff7cf"/>
+      <stop offset="1" stop-color="#aecbff" stop-opacity="0"/>
+    </linearGradient>
+    <g id="star">
+      <circle r="18" fill="url(#glow)"/>
+      <path fill="#fff3cc" d="M0-11Q1-1 8 0Q1 1 0 11Q-1 1-8 0Q-1-1 0-11"/>
+    </g>
+    <g id="meteor">
+      <path fill="url(#trail)" d="M0 -1L172 -68L0 1Z"/>
+      <use href="#star" transform="scale(.62)"/>
+    </g>
+    <pattern id="dust" width="287" height="241" patternUnits="userSpaceOnUse">
+      <path fill="none" stroke="#c2d6ff" stroke-linecap="round" opacity=".62"
+        d="M13 41h.1M64 19h.1M91 86h.1M130 7h.1M154 34h.1M224 19h.1M210 50h.1M264 25h.1M19 65h.1M53 93h.1M127 61h.1M186 107h.1M260 73h.1M202 98h.1M269 111h.1M60 102h.1M11 126h.1M77 127h.1M173 138h.1M253 159h.1M44 197h.1M79 163h.1M186 226h.1M208 165h.1M196 173h.1M132 131h.1M101 211h.1M36 232h.1M246 197h.1M274 211h.1M173 196h.1M144 202h.1M59 187h.1"/>
+      <path fill="none" stroke="#f6f6ff" stroke-linecap="round" stroke-width="1.8" opacity=".74"
+        d="M21 18h.1M78 72h.1M154 113h.1M241 58h.1M33 157h.1M108 178h.1M229 212h.1"/>
+    </pattern>
+    <pattern id="lights" width="533" height="419" patternUnits="userSpaceOnUse" patternTransform="rotate(14)">
+      <use href="#star" transform="translate(153 60) scale(.48)"/>
+      <use href="#star" transform="translate(379 285) scale(.32)"/>
+      <use href="#star" transform="translate(43 345) scale(.24)"/>
+      <path fill="none" stroke="#ffe1a6" stroke-linecap="round" stroke-width="2.4"
+        d="M99 156h.1M270 322h.1M335 29h.1M435 191h.1M512 94h.1M156 337h.1M467 256h.1"/>
+    </pattern>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dust)"/>
+  <rect width="100%" height="100%" fill="url(#lights)"/>
+  <g opacity=".8">
+    <use href="#star" x="7%" y="35%"/>
+    <use href="#star" x="94%" y="6%"/>
+    <use href="#star" x="12%" y="88%"/>
+    <use href="#star" x="94%" y="57%"/>
+    <use href="#meteor" x="73%" y="14%"/>
+    <use href="#meteor" x="12%" y="63%"/>
+  </g>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <svg x="6%" y="2%" width="17%" height="19%" viewBox="0 0 220 143">
+      <path d="M8 47L40 35 74 44 109 70 141 129 196 107 178 50 109 70" stroke="#b8cbff" opacity=".3"/>
+      <path d="M8 47h.1M40 35h.1M74 44h.1M109 70h.1M141 129h.1M196 107h.1" stroke="#e2e8ff" stroke-width="4"/>
+      <use href="#star" x="178" y="50"/>
+    </svg>
+    <svg x="77%" y="78%" width="19%" height="17%" viewBox="0 0 236 127">
+      <path d="M12 98L45 31 121 66 157 17 226 41" stroke="#b8cbff" opacity=".32"/>
+      <path d="M12 98h.1M45 31h.1M157 17h.1M226 41h.1" stroke="#e2e8ff" stroke-width="4"/>
+      <use href="#star" x="121" y="66"/>
+    </svg>
+  </g>
+</svg>
